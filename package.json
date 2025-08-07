@@ -1,0 +1,16 @@
+{
+  "name": "teknosolusi-webapp",
+  "version": "1.0.0",
+  "description": "Aplikasi Profil Perusahaan TeknoSolusi Prima",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Mochamad Abdul Rouf",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2"
+  }
+}
